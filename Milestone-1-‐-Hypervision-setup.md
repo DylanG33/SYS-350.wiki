@@ -1,3 +1,7 @@
+**Link to clear and organized Deliverables:** https://docs.google.com/document/d/1en6QFKsnei63yJRhiZpeRCEjKTZ-HZVV8wU8Evmz6rY/edit?usp=drivesdk 
+
+**_Note that due to not enough screenshots while setting this up initially, I had to use some screenshots (only in the tech journal) from the lab setup guide, my Deliverables are all mine though and are linked above_**
+
 # Initial Install of ESXi on Super4 Server
 ## USB
 1. Download RUFUS on your computer and format the disk to default using it (create a bootable ESXI USB)
